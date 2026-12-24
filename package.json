@@ -1,0 +1,21 @@
+{
+  "name": "tcptf",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "TCPTF: hub de joguinhos rápidos pra jogar no celular com até 8 pessoas",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "engines": {
+    "node": ">=21"
+  },
+  "dependencies": {
+    "@fontsource-variable/rubik": "^5.3.1",
+    "@fontsource/bowlby-one": "^5.3.1",
+    "an-array-of-portuguese-words": "^1.2.0",
+    "ws": "^8.23.4"
+  }
+}
